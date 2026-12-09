@@ -8,13 +8,13 @@ const PORT = process.env.PORT || 3000;
 
 // ---------- AYARLAR (buradan değiştirebilirsin) ----------
 const MATCH_TIME = 1200;      // saniye
-const TARGET = 250000;        // hırsızların kasaya götürmesi gereken para
+const TARGET = 150000;        // hırsızların kasaya götürmesi gereken para
 const RESTOCK = 120;         // silahçı yenilenme süresi
 const ROB_TIME = 6;
 const ROB_COOLDOWN = 90;
-const ARREST_TIME = 1.5;
+const ARREST_TIME = 1.05;
 const JAIL_TIME = 20;
-const RESPAWN = 6;
+const RESPAWN = 4;
 const SPEED = 220;
 const R = 14;                // oyuncu yarıçapı
 
@@ -42,7 +42,7 @@ const MAP = { w: COLS * CW + ROAD, h: ROWS * CH + ROAD, buildings: [], shops: []
 const cell = (c, r, wide = 1) => ({ x: c * CW + ROAD, y: r * CH + ROAD, w: wide * CW - ROAD, h: CH - ROAD });
 const NAMES = ['Merkez Bankası', 'Kuyumcu', 'Market', 'Benzinlik', 'Elektronikçi', 'Eczane', 'Döviz Bürosu', 'Müze', 'Kafe', 'Fırın',
   'Otel', 'Galeri', 'Casino', 'AVM', 'Postane', 'Sinema', 'Restoran', 'Antikacı'];
-const LOOT = [6000, 4500, 1500, 1800, 2500, 1400, 3500, 4000, 1000, 1000, 2200, 3000, 5000, 3800, 2000, 1500, 1300, 2800];
+const LOOT = [8000, 5500, 1800, 2000, 2500, 1400, 3500, 4000, 1000, 1000, 2200, 3000, 5000, 3800, 2000, 1500, 1300, 6000];
 const special = { '2,1': 'station', '0,2': 'shop', '5,1': 'shop', '0,3': 'hideout', '3,1': 'skip' };
 let n = 0;
 for (let r = 0; r < ROWS; r++) for (let c = 0; c < COLS; c++) {
