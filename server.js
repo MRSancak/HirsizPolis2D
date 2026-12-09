@@ -198,7 +198,7 @@ function update(room, dt) {
       broadcast(room, { t: 'log', text: `💰 ${p.name} sığınağa $${p.loot} getirdi` });
       p.loot = 0;
     }
-    if (p.team === 'police') { p.pay = (p.pay || 0) + dt; if (p.pay >= 30) { p.pay = 0; p.money += 400; } } // maaş
+    if (p.team === 'police') { p.pay = (p.pay || 0) + dt; if (p.pay >= 10) { p.pay = 0; p.money += 1000; } } // maaş
   }
   moveBullets(room, dt);
   if (room.banked >= TARGET || room.time <= 0) {
