@@ -7,15 +7,15 @@ const crypto = require('crypto');
 const PORT = process.env.PORT || 3000;
 
 // ---------- AYARLAR (buradan değiştirebilirsin) ----------
-const MATCH_TIME = 600;      // saniye
-const TARGET = 25000;        // hırsızların kasaya götürmesi gereken para
+const MATCH_TIME = 1200;      // saniye
+const TARGET = 250000;        // hırsızların kasaya götürmesi gereken para
 const RESTOCK = 120;         // silahçı yenilenme süresi
 const ROB_TIME = 6;
 const ROB_COOLDOWN = 90;
 const ARREST_TIME = 1.5;
 const JAIL_TIME = 20;
 const RESPAWN = 6;
-const SPEED = 210;
+const SPEED = 220;
 const R = 14;                // oyuncu yarıçapı
 
 // dmg: hasar, range: menzil (piksel), rate: saniyedeki atış, auto: basılı tutunca ateş
