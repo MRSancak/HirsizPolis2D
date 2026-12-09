@@ -12,6 +12,7 @@ Oyun Hakkında
 - toplam çalınması gereken para 150000$ oldu
 - Oyuncu yeniden doğması 4 saniye oldu
 - hırsızları tutuklama süresi 1.5 ten 1.05 saniyeye düşürüldü
+- AWP artık tek atıyor fakat fiyatı 5000 oldu
 ## Version 1.0
 - Hırsızlar bina kapısında E'ye basılı tutup soyar, parayı sığınağa götürür. 25.000$ olunca kazanırlar.
 - Polisler süre (10 dk) bitene kadar bunu engellerse kazanır. Hırsızın yanında E: tutuklama.
