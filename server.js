@@ -26,7 +26,7 @@ const WEAPONS = [
   { name: 'AK-47',        type: 'makineli', ammo: 'makineli', dmg: 27, range: 560, rate: 9,   auto: true,  mag: 30, reload: 2.3, spread: .08,  pellets: 1, price: 3200, stock: 2 },
   { name: 'M4A1',         type: 'makineli', ammo: 'makineli', dmg: 22, range: 600, rate: 11,  auto: true,  mag: 30, reload: 2.1, spread: .05,  pellets: 1, price: 3500, stock: 2 },
   { name: 'M249',         type: 'makineli', ammo: 'makineli', dmg: 20, range: 540, rate: 12,  auto: true,  mag: 80, reload: 4.5, spread: .12,  pellets: 1, price: 5000, stock: 1 },
-  { name: 'AWP',          type: 'keskin nişancı', ammo: 'keskin', dmg: 95, range: 1100, rate: .7, auto: false, mag: 5, reload: 2.8, spread: .004, pellets: 1, price: 4500, stock: 1 },
+  { name: 'AWP',          type: 'keskin nişancı', ammo: 'keskin', dmg: 105, range: 1200, rate: .7, auto: false, mag: 5, reload: 2.8, spread: .004, pellets: 1, price: 5000, stock: 1 },
   { name: 'Remington 870', type: 'pompalı', ammo: 'pompali', dmg: 14, range: 250,  rate: 1.1, auto: false, mag: 6,  reload: 2.6, spread: .30,  pellets: 8, price: 1800, stock: 2 },
 ];
 const AMMO = {
